@@ -5,8 +5,8 @@
 - **Mata Kuliah**: Fundamen Sains Data
 - **Tipe Tugas**: Praktik Berkelompok
 - **Anggota Kelompok**: 
-  1. Galang Adika Ramadhan
-  2. 
+  1. Galang Adika Ramadhan (24523275)
+  2. Muhammad Fikri Saleh (24523227)
 
 ---
 
